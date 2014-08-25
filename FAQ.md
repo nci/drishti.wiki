@@ -4,6 +4,29 @@
 
 ***
 
+<a name="top">
+[**Program Fails**](#gpu)
+
+[**Operations on Volume Data**](#volop)
+
+[**Multiple Volumes**](#mulvol)
+
+[**Image/Movie generation**](#imgmov)
+
+***
+
+<a name="gpu">
+
+**I get a message _error linking texProgObj_ ?**
+
+  The error occurs because the graphics card on the machine does not support the required OpenGL version (OpenGL 2.0 or higher).  Please try updating the graphics driver.
+
+[Top](#top)
+***
+***
+
+<a name="volop">
+
 **Is it possible to export a segmented volume (tag data or image data) as TIFF slices so that it can be imported into another program like Avizo?**
 
    Once the volume is segmented in Drishti (classified using transfer functions and/or painting), you can save the volume using [rescale](Commands via Main Window#rescale) or [reslice](Commands via Main Window#reslice) option.  This will save the raw volume applying the current transfer function - i.e. all voxels that are transparent are saved as 0 values.  The data has 13 byte header.
@@ -12,12 +35,7 @@ If Avizo allows reading raw files, then the saved raw file can be used directly 
 
 Otherwise, load the raw file in importer and use "Save Images" option to save individual slice images.
 
-***
-
-**I get a message _error linking texProgObj_ ?**
-
-  The error occurs because the graphics card on the machine does not support the required OpenGL version (OpenGL 2.0 or higher).  Please try updating the graphics driver.
-
+[Top](#top)
 ***
 
 **How to reorient volume ?**
@@ -28,6 +46,7 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
 
   If the data has been painted, tagged voxels for specific tag value can be saved as volume.
 
+[Top](#top)
 ***
 
 **How to resample/rescale volume ?**
@@ -38,13 +57,18 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
 
   If the data has been painted, tagged voxels for specific tag value can be saved as volume.
 
+[Top](#top)
 ***
 
 **How to save painted volume ?**
 
   Use [rescale](Commands via Main Window#rescale) or [reslice](Commands via Main Window#reslice) command.
 
+[Top](#top)
 ***
+***
+
+<a name="mulvol">
 
 **How does one translate one volume wrt another?  I’ve got two volumes, a long one and a short one.  The short one should be in the middle of the long one, so I need to translate the short one half the length of the long one.**
 
@@ -55,7 +79,7 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
   When a transfer function set is specified in bricks where multiple volumes are present, the specified tf set is applied to volume 0, then next set (tfset+1) is applied to volume 1 and so on.  For example, if Set 3 is specified for a bricks and we have 4 volumes, then Volume 0 will be rendered with Set 3, Volume 1 with Set 4, Volume 2 with Set 5 and Volume 3 with Set 6.
   Same logic applies for blending operations as well.
 
-
+[Top](#top)
 ***
 
 **When multiple volumes are loaded, does anyone know how to select and move just one of them?**
@@ -63,7 +87,11 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
   Use bricks - have a look at
 http://sf.anu.edu.au/~acl900/tmp/help-videos/movevolumeswithbricks.swf
 
+[Top](#top)
 ***
+***
+
+<a name="imgmov">
 
 **How to create movies on Mac**
 
@@ -76,4 +104,14 @@ http://sf.anu.edu.au/~acl900/tmp/help-videos/movevolumeswithbricks.swf
 
   http://www.renevolution.com/how-to-install-ffmpeg-on-mac-os-x/
 
+[Top](#top)
+***
+
+**What do I get transparent background in saved image even when I can see black background in Drishti window ?**
+
+  When background colour is set to (0,0,0) then the background is transparent, but it is shown as black in Drishti rendering window.  Different imaging programs treat transparent backgrounds differently, some show it as black, some gray, some checkered.  The transparent background allows users to embed images onto different backgrounds.
+
+  If you want black background in the saved image, set background RGB colour in "Preferences" panel to any above 0 (for e.g. 1,1,1), which is for all practical purposes black.
+
+[Top](#top)
 ***
