@@ -82,6 +82,9 @@ Users can enter commands in the Main Window via Command Dialog.  Press spacebar 
 * [translatey](#translatey)
 * [translatez](#translatez)
 
+***
+***
+
 <a name="addplight">
 ### addplight
 Add point/string light source.
