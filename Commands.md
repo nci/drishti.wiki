@@ -1,6 +1,82 @@
 <a name="top">
-* [addplight](#addplight)
-* [reslice](#reslice)
+[addplight](#addplight)
+[addrotation](*addrotation)
+[addrotationanimation](*addrotationanimation)
+[addrotationx](*addrotationx)
+[addrotationy](*addrotationy)
+[addrotationz](*addrotationz)
+[autospin](*autospin)
+[backgroundrender](*backgroundrender)
+[blend](*blend)
+[caption](*caption)
+[clip](*clip)
+[colorbar](*colorbar)
+[countcells](*countcells)
+[crop](*crop)
+[deselectall](*deselectall)
+[disablegrabpoints](*disablegrabpoints)
+[disablevolumeupdates](*disablevolumeupdates)
+[displace](*displace)
+[dissect](*dissect)
+[enablegrabpoints](*enablegrabpoints)
+[enablevolumeupdates](*enablevolumeupdates)
+[floatprecision](*floatprecision)
+[geosteps](*geosteps)
+[getangle](*getangle)
+[getsurfacearea](*getsurfacearea)
+[getvolume](*getvolume)
+[glow](*glow)
+[grid](*grid)
+[interpolatevolumes](*interpolatevolumes)
+[loadbarepoints](*loadbarepoints)
+[loadgrid](*loadgrid)
+[loadimage](*loadimage)
+[loadnetwork](*loadnetwork)
+[loadpath](*loadpath)
+[loadpathgroup](*loadpathgroup)
+[loadply](*loadply)
+[loadpoints](*loadpoints)
+[loadvector](*loadvector)
+[masktf](*masktf)
+[mix](*mix)
+[mop](*mop)
+[move](*move)
+[movescreenx](*movescreenx)
+[movescreeny](*movescreeny)
+[movescreenz](*movescreenz)
+[movex](*movex)
+[movey](*movey)
+[movez](*movez)
+[path](*path)
+[point](*point)
+[pointcolor](*pointcolor)
+[pointsize](*pointsize)
+[removebarepoints](*removebarepoints)
+[removepoints](*removepoints)
+[rescale](*rescale)
+[resetcamera](*resetcamera)
+[resetfov](*resetfov)
+[resetimage](*resetimage)
+[resettempdir](*resettempdir)
+[reslice](*reslice)
+[rotate](*rotate)
+[rotatescreenx](*rotatescreenx)
+[rotatescreeny](*rotatescreeny)
+[rotatescreenz](*rotatescreenz)
+[rotatex](*rotatex)
+[rotatey](*rotatey)
+[rotatez](*rotatez)
+[savepath](*savepath)
+[savepoitns](*savepoitns)
+[scalebar](*scalebar)
+[setfov](*setfov)
+[setlod](*setlod)
+[tempdir](*tempdir)
+[texsizereducefraction](*texsizereducefraction)
+[translate](*translate)
+[translatex](*translatex)
+[translatey](*translatey)
+[translatez](*translatez)
 
 <a name="addplight">
 ### addplight
@@ -16,6 +92,22 @@ Light sources are animatable.
 
 [Top](#top)
 ***
+
+<a name="addrotationanimation">
+### addrotationanimation
+addrotationanimation
+addrotationanimation [x/y/z] [angle] [frames]
+Simplest way to add rotation animation to keyframe editor.  Two keyframes will be added to the keyframe editor.  First frame with rotation angle 0 and second frame is set at frame number [frames] with rotation angle set to [angle].
+
+Default value for axis is x-axis, angle is 360 degrees and frames is also 360.
+
+Examples :
+addrotationanimation
+addrotationanimation y 90 400
+
+[Top](#top)
+***
+
 
 <a name="reslice">
 ### reslice
