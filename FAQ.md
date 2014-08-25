@@ -1,9 +1,11 @@
-### Citing Drishti
+**Citing Drishti**
+
   Ajay Limaye; Drishti: a volume exploration and presentation tool. Proc. SPIE 8506, Developments in X-Ray Tomography VIII, 85060X (October 17, 2012)
 
 ***
 
-### Is it possible to export a segmented volume (tag data or image data) as TIFF slices so that it can be imported into another program like Avizo?
+**Is it possible to export a segmented volume (tag data or image data) as TIFF slices so that it can be imported into another program like Avizo?**
+
    Once the volume is segmented in Drishti (classified using transfer functions and/or painting), you can save the volume using [rescale](Commands via Main Window#rescale) or [reslice](Commands via Main Window#reslice) option.  This will save the raw volume applying the current transfer function - i.e. all voxels that are transparent are saved as 0 values.  The data has 13 byte header.
 
 If Avizo allows reading raw files, then the saved raw file can be used directly - you just need to make sure that Avizo ignore the 13 byte header.
@@ -12,12 +14,14 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
 
 ***
 
-### I get a message _error linking texProgObj_ ?
+**I get a message _error linking texProgObj_ ?**
+
   The error occurs because the graphics card on the machine does not support the required OpenGL version (OpenGL 2.0 or higher).  Please try updating the graphics driver.
 
 ***
 
-### How to reorient volume ?
+**How to reorient volume ?**
+
   Reorient the image the way you want, so that view direction coincides with the final Z-axis.  Then give [reslice](Commands via Main Window#reslice) command.  The volume data that is stored in the texture memory will be rendered and stored as volume.  The current level of subsampling will affect the final volume size.  The data will be linearly interpolated.
 
   Reoriented volume can also be sub-sampled or super-sampled before storing to change the size of the data.
@@ -26,7 +30,8 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
 
 ***
 
-### How to resample/rescale volume ?
+**How to resample/rescale volume ?**
+
   Use [rescale](Commands via Main Window#rescale) command.  The volume data that is stored in the texture memory will be rendered and stored as volume.  The current level of subsampling will affect the final volume size.  The data will be linearly interpolated.
 
   The volume can be sub-sampled or super-sampled before storing to change the size of the data.
@@ -35,12 +40,14 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
 
 ***
 
-### How to save painted volume ?
+**How to save painted volume ?**
+
   Use [rescale](Commands via Main Window#rescale) or [reslice](Commands via Main Window#reslice) command.
 
 ***
 
-### How does one translate one volume wrt another?  I’ve got two volumes, a long one and a short one.  The short one should be in the middle of the long one, so I need to translate the short one half the length of the long one.
+**How does one translate one volume wrt another?  I’ve got two volumes, a long one and a short one.  The short one should be in the middle of the long one, so I need to translate the short one half the length of the long one.**
+
   For translation use bricks.  Set the transfer functions such that each brick shows one volume.  Then translate appropriate brick - remember that the coordinates are normalised.
 
   When using multiple volumes, the transfer function assignment works as follows :
@@ -51,7 +58,22 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
 
 ***
 
-### When multiple volumes are loaded, does anyone know how to select and move just one of them?
+**When multiple volumes are loaded, does anyone know how to select and move just one of them?**
+
   Use bricks - have a look at
 http://sf.anu.edu.au/~acl900/tmp/help-videos/movevolumeswithbricks.swf
 
+***
+
+**How to create movies on Mac**
+
+  If you have ffmpeg on your machine then following command will generate quicktime movie :
+  '''ffmpeg -i images%5d.png test.mov'''
+
+  ffmpeg can be installed via homebrew -
+
+  http://chrisandjo.com/redletter/building-ffmpeg-on-your-mac-with-homebrew/
+
+  http://www.renevolution.com/how-to-install-ffmpeg-on-mac-os-x/
+
+***
