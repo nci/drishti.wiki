@@ -7,7 +7,7 @@ Drishti has been developed keeping in mind the end-use : visualizing tomography 
 Drishti works on GPUs having OpenGL 2.0 capability.
 
 ## Basics of Drishti
-by Bailey Lovett
+by Bailey Lovett<br>
 http://www.scribd.com/doc/191007517/The-Basics-of-Drishti-A-Free-To-Download-Volume-Exploration-Presentation-Tool
 
 ## You tube channel
@@ -18,7 +18,7 @@ http://sf.anu.edu.au/~acl900/tmp/help-videos/
 http://sf.anu.edu.au/Vizlab/drishti/help.shtml
 
 ## Subscribe to Drishti User Group
-[Visit this group](http://groups.google.com/group/drishti-user-group?hl=en)
+[Visit this group](http://groups.google.com/group/drishti-user-group?hl=en)<br>
 [Subscribe](http://groups.google.com/group/drishti-user-group/boxsubscribe)
 
 Contact
