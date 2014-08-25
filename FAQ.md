@@ -1,3 +1,8 @@
+### Citing Drishti
+  Ajay Limaye; Drishti: a volume exploration and presentation tool. Proc. SPIE 8506, Developments in X-Ray Tomography VIII, 85060X (October 17, 2012)
+
+***
+
 ### Is it possible to export a segmented volume (tag data or image data) as TIFF slices so that it can be imported into another program like Avizo?
    Once the volume is segmented in Drishti (classified using transfer functions and/or painting), you can save the volume using [rescale](Commands via Main Window#rescale) or [reslice](Commands via Main Window#reslice) option.  This will save the raw volume applying the current transfer function - i.e. all voxels that are transparent are saved as 0 values.  The data has 13 byte header.
 
@@ -34,3 +39,19 @@ Otherwise, load the raw file in importer and use "Save Images" option to save in
   Use [rescale](Commands via Main Window#rescale) or [reslice](Commands via Main Window#reslice) command.
 
 ***
+
+### How does one translate one volume wrt another?  I’ve got two volumes, a long one and a short one.  The short one should be in the middle of the long one, so I need to translate the short one half the length of the long one.
+  For translation use bricks.  Set the transfer functions such that each brick shows one volume.  Then translate appropriate brick - remember that the coordinates are normalised.
+
+  When using multiple volumes, the transfer function assignment works as follows :
+  set 0 for volume 0, set 1 for volume 1, set 2 for volume 2, etc.  Any transfer function (name may be anything TF0, TF1, - which can be changed by clicking on the name and changing it) when switched on for a set will be composited with other transfer functions in that set.
+  When a transfer function set is specified in bricks where multiple volumes are present, the specified tf set is applied to volume 0, then next set (tfset+1) is applied to volume 1 and so on.  For example, if Set 3 is specified for a bricks and we have 4 volumes, then Volume 0 will be rendered with Set 3, Volume 1 with Set 4, Volume 2 with Set 5 and Volume 3 with Set 6.
+  Same logic applies for blending operations as well.
+
+
+***
+
+### When multiple volumes are loaded, does anyone know how to select and move just one of them?
+  Use bricks - have a look at
+http://sf.anu.edu.au/~acl900/tmp/help-videos/movevolumeswithbricks.swf
+
