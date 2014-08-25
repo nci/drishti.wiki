@@ -100,8 +100,7 @@ addrotation x y z a
 Rotate camera by a degrees about the axis defined by vector x,y,z from its current orientation. The vector x,y,z is internally normalized.
 
 ```
-Example :
-addrotation 0.1 1.0 0.5 40
+Example :  addrotation 0.1 1.0 0.5 40
 ```
 [Top](#top)
 ***
@@ -113,8 +112,7 @@ addrotationx a
 Rotate camera by a degrees about X-axis from its current orientation.
 
 ```
-Example :
-addrotationx 30
+Example :  addrotationx 30
 ```
 [Top](#top)
 ***
@@ -126,8 +124,7 @@ addrotationy a
 Rotate camera by a degrees about Y-axis from its current orientation.
 
 ```
-Example :
-addrotationy 30
+Example :  addrotationy 30
 ```
 [Top](#top)
 ***
@@ -139,8 +136,7 @@ addrotationz a
 Rotate camera by a degrees about Z-axis from its current orientation.
 
 ```
-Example :
-addrotationy 30
+Example :  addrotationy 30
 ```
 [Top](#top)
 ***
@@ -152,10 +148,11 @@ Simplest way to add rotation animation to keyframe editor.  Two keyframes will b
 
 Default value for axis is x-axis, angle is 360 degrees and frames is also 360.
 
+```
 Examples :
 addrotationanimation
 addrotationanimation y 90 400
-
+```
 [Top](#top)
 ***
 
@@ -164,9 +161,10 @@ addrotationanimation y 90 400
 ### autospin
 autospin [off]
 When left mouse button is quickly dragged and released, model goes into auto-spin mode.
+```
 autospin off : switch off auto-spin
 autospin : switch on auto-spin
-
+```
 [Top](#top)
 ***
 
@@ -223,6 +221,7 @@ If one keyframe has $n(val1) and subsequent keyframe has $n(val2) then the inter
 <a name="clip">
 ### clip
 When three points are specified a clip plane can be added.
+
 Clip plane allow users to cull regions in the volume. When the clip plane widget is visible press spacebar while hovering on the widget to change clip plane parameters via a parameter dialog.
 
 [Top](#top)
@@ -232,6 +231,7 @@ Clip plane allow users to cull regions in the volume. When the clip plane widget
 <a name="colorbar">
 ### colorbar
 Adds color legend / colormap to the display.
+
 By default color legend will display colormap from set 0 transfer functions.
 Multiple color legends can be added.
 
@@ -288,6 +288,7 @@ This option also helps in slightly increasing rendering speeds while rendering l
 <a name="disablevolumeupdates">
 ### disablevolumeupdates
 Do not upload a new texture even when subvolume is changed.
+
 By default, texture is updated whenever subvolume is changed.
 
 [Top](#top)
@@ -317,6 +318,7 @@ Dissect can be morphed into crop/blend/glow/displace.
 <a name="enablegrabpoints">
 ### enablegrabpoints
 Enable mouse grabbing for points.  Mouse grabbing for points will remain enabled till it is switched off with "disablegrabpoints".
+
 By default mouse grabbing is enabled for points.
 
 [Top](#top)
@@ -326,6 +328,7 @@ By default mouse grabbing is enabled for points.
 <a name="enablevolumeupdates">
 ### enablevolumeupdates
 Enable texture updates whenever subvolume is changed.
+
 By default subvolume updates are enabled.
 
 [Top](#top)
@@ -335,7 +338,9 @@ By default subvolume updates are enabled.
 <a name="floatprecision">
 ### floatprecision
 floatprecision value
+
 Sets the precision for displaying floating point numbers - i.e. maximum number of significant digits.
+
 Default value is 2 - i.e. 2 digits after decimal point.
 
 [Top](#top)
@@ -345,7 +350,9 @@ Default value is 2 - i.e. 2 digits after decimal point.
 <a name="geosteps">
 ### geosteps
 geosteps
+
 geosteps <int>
+
 The rendering of meshes becomes slowers when "merge with volume" is switched on in the mesh dialog.  This happens because the mesh is diced up into several slabs which results in coarse level sorting of triangles in that mesh.  These mesh slabs are then rendered with the volume (if available).  Higher number of slabs result in slower rendering.  The parameter "geosteps" controls the number of slabs that are rendered.  Higher value results in lesses number of slabs (coarser sorting) and faster rendering.
 
 Default value is 1.
@@ -365,6 +372,7 @@ Given three points calculate angle in degrees.
 <a name="getsurfacearea">
 ### getsurfacearea
 getsurfacearea [tag]
+
 Calculate surface area by counting surface voxels (similar to getvolume).  When getsurfacearea is supplied with tag, only those surface voxels that have the given tag value are counted.
 
 [Top](#top)
@@ -374,6 +382,7 @@ Calculate surface area by counting surface voxels (similar to getvolume).  When 
 <a name="getvolume">
 ### getvolume
 getvolume [tag]
+
 Calculate volume by counting voxels that have non-zero opacity, i.e. count voxels that are shown.  When getvolume is supplied with tag, only those voxels that have the given tag value are counted.
 
 [Top](#top)
@@ -392,7 +401,8 @@ Glow can be morphed into crop/dissect/blend/displace.
 
 <a name="grid">
 ### grid
-grid <columns> <rows>
+grid columns rows
+
 Add a grid using the selected set of points in column mahor fashion. If none of the points is selected, the grid is created using all the available points.
 The order of selection of points affects the grid.
 
@@ -405,6 +415,7 @@ Once a grid is created, points used for creating the grid are removed. The grid 
 <a name="interpolatevolumes">
 ### interpolatevolumes
 interpolatevolumes [no|color|value]
+
 Linearly interpolates color/voxel values between two volumes in double volume.  The interpolation ratio varies between 0.0 and 1.0 : color/val = (1-frc)*volume1 + frc*volume2.  This ratio is automatically determined based on the frame number and the timestep number of the first volume.  At keyframes this value is always 0.0.
 
 Default is no interpolation between the volumes.
@@ -561,6 +572,7 @@ Once loaded these points can be edited.
 <a name="loadvector">
 ### loadvector
 Load vector field from a text file.
+
 User will be asked for the text file name from which the points and vectors will be loaded. This file must be a text file with number of points at the top followed by point and vector per line.  Each line must have atleast 4 values and upto 6 values.  The first 3 values will be treated as position.  The missing vector values will be filled with 0.
 
 Once loaded user can assign colour gradient based on vector length.
@@ -590,6 +602,7 @@ Users can use this format for loading scatter plot data - pos and value.
 <a name="masktf">
 ### masktf
 masktf [tfset]
+
 Used for creating the empty space skipping volume.  This volume is used as a mask.  The rendering is limited to within the non-zero regions of this mask.
 
 [Top](#top)
@@ -631,6 +644,7 @@ mix tag no - turn of tagging.
 <a name="mop">
 ### mop
 mop
+
 mop [option] [parameters]
 
 When only mop is specified, command dialog for mop will open up.
