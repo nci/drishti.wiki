@@ -178,6 +178,7 @@ Toggle rendering to framebuffer object. Default is render to framebuffer object.
 When backgroundrender is switched off, regions of the render window occluded by other overlapping windows are not drawn, consequently the images may be saved with parts of overlapping windows.
 
 When users want to save images with transparent background - set the background colour to black and switch off backgroundrender.
+
 [Top](#top)
 ***
 
@@ -223,6 +224,7 @@ If one keyframe has $n(val1) and subsequent keyframe has $n(val2) then the inter
 ### clip
 When three points are specified a clip plane can be added.
 Clip plane allow users to cull regions in the volume. When the clip plane widget is visible press spacebar while hovering on the widget to change clip plane parameters via a parameter dialog.
+
 [Top](#top)
 ***
 
@@ -247,6 +249,7 @@ Press DEL to remove it.
 <a name="countcells">
 ### countcells
 Count the number of isolated regions, as defined by the transfer function. Only those voxels that have opacity greater than zero according to the current transfer function will be considered for locating isolated regions.
+
 [Top](#top)
 ***
 
@@ -256,6 +259,7 @@ Count the number of isolated regions, as defined by the transfer function. Only 
 When two points are specified a crop widget can be added. Crops allow users to cull regions in the volume. When the crop widget is visible press spacebar while hovering on the widget to change crop parameters via a parameter dialog.
 
 Crop can be morphed into dissect/blend/glow/displace.
+
 [Top](#top)
 ***
 
@@ -263,6 +267,7 @@ Crop can be morphed into dissect/blend/glow/displace.
 <a name="deselectall">
 ### deselectall
 Deselect all selected/active points.
+
 [Top](#top)
 ***
 
@@ -275,6 +280,7 @@ By default mouse grabbing is enabled for points.
 When there is many points, it might happen that while draggning the mouse across the screen, a point might get activated and moved around quite unintentionally.  This option is to avoid that.
 
 This option also helps in slightly increasing rendering speeds while rendering large point clouds.  When mouse grabbing is enabled, before each frame is rendered, a search is performed to find any grabbable object below the current mouse position.  Reducing the number of grabbable object will reduce this search time.
+
 [Top](#top)
 ***
 
@@ -283,6 +289,7 @@ This option also helps in slightly increasing rendering speeds while rendering l
 ### disablevolumeupdates
 Do not upload a new texture even when subvolume is changed.
 By default, texture is updated whenever subvolume is changed.
+
 [Top](#top)
 ***
 
@@ -292,6 +299,7 @@ By default, texture is updated whenever subvolume is changed.
 When two points are specified a displace widget can be added. Displace allow users to move parts within the selected region. When the displace widget is visible press spacebar while hovering on the widget to change displace parameters via a parameter dialog.
 
 Displace can be morphed into crop/dissect/blend/glow.
+
 [Top](#top)
 ***
 
@@ -301,6 +309,7 @@ Displace can be morphed into crop/dissect/blend/glow.
 When two points are specified a dissect widget can be added. Dissect allow users to cut open regions in the volume. When the dissect widget is visible press spacebar while hovering on the widget to change dissect parameters via a parameter dialog.
 
 Dissect can be morphed into crop/blend/glow/displace.
+
 [Top](#top)
 ***
 
@@ -309,6 +318,7 @@ Dissect can be morphed into crop/blend/glow/displace.
 ### enablegrabpoints
 Enable mouse grabbing for points.  Mouse grabbing for points will remain enabled till it is switched off with "disablegrabpoints".
 By default mouse grabbing is enabled for points.
+
 [Top](#top)
 ***
 
@@ -317,6 +327,7 @@ By default mouse grabbing is enabled for points.
 ### enablevolumeupdates
 Enable texture updates whenever subvolume is changed.
 By default subvolume updates are enabled.
+
 [Top](#top)
 ***
 
@@ -326,6 +337,7 @@ By default subvolume updates are enabled.
 floatprecision value
 Sets the precision for displaying floating point numbers - i.e. maximum number of significant digits.
 Default value is 2 - i.e. 2 digits after decimal point.
+
 [Top](#top)
 ***
 
@@ -335,7 +347,9 @@ Default value is 2 - i.e. 2 digits after decimal point.
 geosteps
 geosteps <int>
 The rendering of meshes becomes slowers when "merge with volume" is switched on in the mesh dialog.  This happens because the mesh is diced up into several slabs which results in coarse level sorting of triangles in that mesh.  These mesh slabs are then rendered with the volume (if available).  Higher number of slabs result in slower rendering.  The parameter "geosteps" controls the number of slabs that are rendered.  Higher value results in lesses number of slabs (coarser sorting) and faster rendering.
+
 Default value is 1.
+
 [Top](#top)
 ***
 
@@ -343,6 +357,7 @@ Default value is 1.
 <a name="getangle">
 ### getangle
 Given three points calculate angle in degrees.
+
 [Top](#top)
 ***
 
@@ -351,6 +366,7 @@ Given three points calculate angle in degrees.
 ### getsurfacearea
 getsurfacearea [tag]
 Calculate surface area by counting surface voxels (similar to getvolume).  When getsurfacearea is supplied with tag, only those surface voxels that have the given tag value are counted.
+
 [Top](#top)
 ***
 
@@ -359,6 +375,7 @@ Calculate surface area by counting surface voxels (similar to getvolume).  When 
 ### getvolume
 getvolume [tag]
 Calculate volume by counting voxels that have non-zero opacity, i.e. count voxels that are shown.  When getvolume is supplied with tag, only those voxels that have the given tag value are counted.
+
 [Top](#top)
 ***
 
@@ -368,6 +385,7 @@ Calculate volume by counting voxels that have non-zero opacity, i.e. count voxel
 When two points are specified a glow widget can be added. Glow allow users to emissive glow within the selected region. When the glow widget is visible press spacebar while hovering on the widget to change glow parameters via a parameter dialog.
 
 Glow can be morphed into crop/dissect/blend/displace.
+
 [Top](#top)
 ***
 
@@ -379,6 +397,7 @@ Add a grid using the selected set of points in column mahor fashion. If none of 
 The order of selection of points affects the grid.
 
 Once a grid is created, points used for creating the grid are removed. The grid can be modified after it has been created - rows or columns of points can be added and removed from the grid.  Individual points on the grid can be moved.
+
 [Top](#top)
 ***
 
@@ -387,7 +406,9 @@ Once a grid is created, points used for creating the grid are removed. The grid 
 ### interpolatevolumes
 interpolatevolumes [no|color|value]
 Linearly interpolates color/voxel values between two volumes in double volume.  The interpolation ratio varies between 0.0 and 1.0 : color/val = (1-frc)*volume1 + frc*volume2.  This ratio is automatically determined based on the frame number and the timestep number of the first volume.  At keyframes this value is always 0.0.
+
 Default is no interpolation between the volumes.
+
 [Top](#top)
 ***
 
@@ -405,7 +426,8 @@ Example :
   2.5 1.0 4.0
   0.5 1.5 6.0
 ```
-**Once loaded these points cannot be edited.**
+Once loaded these points cannot be edited.
+
 [Top](#top)
 ***
 
@@ -445,6 +467,7 @@ Example :
 <a name="loadimage">
 ### loadimage
 Load background image from a file. User will be asked for the image file. This image will be drawn for the background instead of background color.
+
 [Top](#top)
 ***
 
@@ -452,6 +475,7 @@ Load background image from a file. User will be asked for the image file. This i
 <a name="loadnetwork">
 ### loadnetwork
 Load network file.
+
 [Top](#top)
 ***
 
@@ -498,8 +522,11 @@ Example :
 <a name="loadpathgroup">
 ### loadpathgroup
 Load paths from a file.  All the paths in the file are treated as a single entity.  Points cannot be added or removed from a pathgroup.
+
 Users can also load indexed paths.
+
 More information can be found under loadpath help.
+
 [Top](#top)
 ***
 
@@ -507,6 +534,7 @@ More information can be found under loadpath help.
 <a name="loadply">
 ### loadply
 Load .ply Stanford formatted polygon file.
+
 [Top](#top)
 ***
 
@@ -525,6 +553,7 @@ Example :
 ```
 
 Once loaded these points can be edited.
+
 [Top](#top)
 ***
 
@@ -562,6 +591,7 @@ Users can use this format for loading scatter plot data - pos and value.
 ### masktf
 masktf [tfset]
 Used for creating the empty space skipping volume.  This volume is used as a mask.  The rendering is limited to within the non-zero regions of this mask.
+
 [Top](#top)
 ***
 
@@ -645,6 +675,7 @@ Supported options :
 * thicken
 * update
 * xor
+
 [Top](#top)
 ***
 
@@ -741,6 +772,7 @@ The order of selection of points affects the path.
 Path consists of atleast 2 points.
 
 Once a path is created points used for creating the path are removed. The path can be modified after it has been created - points can be added, moved and removed from the path.
+
 [Top](#top)
 ***
 
@@ -748,19 +780,21 @@ Once a path is created points used for creating the path are removed. The path c
 <a name="point">
 ### point
 point x y z
+
 Add a point at the given x,y,z coordinates.
 ```
 Example : point 10 20.5 123
 ```
 Users can also add points by using Shift+Left click on visible region of the volume.
+
 [Top](#top)
 ***
 
 
 <a name="pointcolor">
 ### pointcolor
-pointcolor
 Set the point color for display.  A color dialog will pop via which color can be selected.
+
 [Top](#top)
 ***
 
@@ -768,8 +802,11 @@ Set the point color for display.  A color dialog will pop via which color can be
 <a name="pointsize">
 ### pointsize
 pointsize [size]
+
 Set the point size for display.
+
 Default value is 20 pixels.
+
 [Top](#top)
 ***
 
@@ -777,6 +814,7 @@ Default value is 20 pixels.
 <a name="removebarepoints">
 ### removebarepoints
 Remove all points that were loaded as bare points.
+
 [Top](#top)
 ***
 
@@ -798,6 +836,7 @@ removepoints selected
 <a name="rescale">
 ### rescale
 rescale
+
 rescale [sampling] [tag]
 
 Similar to reslice, except the data is saved in the original orientation.
@@ -818,6 +857,7 @@ Applying this operation to double volumes gives the ability to perform volume ca
 <a name="resetcamera">
 ### resetcamera
 Reset camera to examine mode.  Show entire scene.
+
 [Top](#top)
 ***
 
@@ -825,6 +865,7 @@ Reset camera to examine mode.  Show entire scene.
 <a name="resetfov">
 ### resetfov
 Reset the (vertical) field of view to default value. Default value is 45 degrees.
+
 [Top](#top)
 ***
 
@@ -832,6 +873,7 @@ Reset the (vertical) field of view to default value. Default value is 45 degrees
 <a name="resetimage">
 ### resetimage
 Reset background image. No background image will be drawn, instead the background color will be used to the fill the background.
+
 [Top](#top)
 ***
 
@@ -839,9 +881,12 @@ Reset background image. No background image will be drawn, instead the backgroun
 <a name="resettempdir">
 ### resettempdir
 tempdir/resettempdir
+
 Set temporary directory to store temporary files created by the program.
 When not set (which is default), these files are stored in the directory where .pvl.nc file resides.
+
 Give "resettempdir" to reset temporary directory.
+
 [Top](#top)
 ***
 
@@ -953,6 +998,7 @@ Example : rotatez 30
 <a name="savepath">
 ### savepath
 Save all paths into a file. User will be asked for the text file name into which the path points will be saved. For each path this file will have number of coordinates at the top followed by point coordinates.
+
 [Top](#top)
 ***
 
@@ -960,6 +1006,7 @@ Save all paths into a file. User will be asked for the text file name into which
 <a name="savepoints">
 ### savepoints
 Save points into a file. User will be asked for the text file name into which the points will be saved. This file will have number of points at the top followed by one point (i.e. 3 values) per line.
+
 [Top](#top)
 ***
 
@@ -967,20 +1014,25 @@ Save points into a file. User will be asked for the text file name into which th
 <a name="scalebar">
 ### scalebar
 scalebar [voxels/voxelunit]
+
 Adds scale bar to the display.
+
 Multiple scale bars can be added.
 
 By default scalebar will display 100 voxels/voxelunits across. If the dataset has voxelunits specified in the volume information, then the number is taken in voxelunits (i.e. micron, cm, mm etc), otherwise it is taken to mean number of voxels.
 
 The scale is correct for orthographic projection.
+
 For perspective projection the scale is correct for the central portion of the object.  In perspective projection, the object scaling will be larger for closer regions than for the away regions.  Hence the scalebar displays the scale that is correct at the center of the object.
 
 Hover over scalebar to activate it.
+
 The scalebar can be moved around.
+```
 Press h/v to change the style - horizontal/vertical.
 Press u/d/l/r to change the text position - up/down/left/right for appropriate style.
 Press DEL to remove it.
-
+```
 Scalebars positions can be animated.
 ```
 Examples :
@@ -995,6 +1047,7 @@ scalebar 10 - If voxelunits are specified then the scalebar is drawn such that i
 setfov fov
 
 Set (vertical) field of view, fov, in degrees. Default value is 45 degrees.
+
 [Top](#top)
 ***
 
@@ -1002,8 +1055,11 @@ Set (vertical) field of view, fov, in degrees. Default value is 45 degrees.
 <a name="setlod">
 ### setlod
 setlod lod
+
 Set the highest Level of Detail (lod) to load in hires mode. The highest level of detail is the amount of subsampling needed to fit the selected subvolume in the available texture memory. Default value is 1 (i.e. no subsampling required - load full resolution whenever possible). The program will automatically calculate level of detail that is needed taking into account the user defined limit. For e.g.
+
 To set level 3 subsampled volume as the most detailed version : setlod 3
+
 [Top](#top)
 ***
 
@@ -1011,9 +1067,12 @@ To set level 3 subsampled volume as the most detailed version : setlod 3
 <a name="tempdir">
 ### tempdir
 tempdir/resettempdir
+
 Set temporary directory to store temporary files created by the program.
 When not set (which is default), these files are stored in the directory where .pvl.nc file resides.
+
 Give "resettempdir" to reset temporary directory.
+
 [Top](#top)
 ***
 
@@ -1021,6 +1080,7 @@ Give "resettempdir" to reset temporary directory.
 <a name="texsizereducefraction">
 ### texsizereducefraction
 texsizereducefraction frc
+
 The volume data is loaded in 2D textures on graphics card. Sometime (seen on cards allowing 8Kx8K textures) the volume data does not get loaded properly onto the texture memory. Use this option to restrict the size of 2D textures that Drishti can use. Default value is 1.0.
 
 ```
