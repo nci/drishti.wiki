@@ -1,3 +1,7 @@
+Users can enter commands in the Main Window via Command Dialog.  Press spacebar to bring up the command dialog panel.
+
+[[images/maincmddialog.png]]
+
 <a name="top">
 * [addplight](#addplight)
 * [addrotation](#addrotation)
