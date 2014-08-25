@@ -160,6 +160,7 @@ addrotationanimation y 90 400
 <a name="autpspin">
 ### autospin
 autospin [off]
+
 When left mouse button is quickly dragged and released, model goes into auto-spin mode.
 ```
 autospin off : switch off auto-spin
@@ -171,6 +172,7 @@ autospin : switch on auto-spin
 <a name="backgroundrender">
 ### backgroundrender
 backgroundrender [no]
+
 Toggle rendering to framebuffer object. Default is render to framebuffer object. By rendering to framebuffer object, the image is drawn and saved properly even when other windows overlap the render window.
 
 When backgroundrender is switched off, regions of the render window occluded by other overlapping windows are not drawn, consequently the images may be saved with parts of overlapping windows.
