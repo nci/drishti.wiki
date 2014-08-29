@@ -128,7 +128,7 @@ mop clip
 
 Apply clipping operations to the mask buffer.  This will set the clipped voxels in the mask to 0.  The clip plane can now be removed.
 
-* The clipped voxels are restored with next mask buffer update. *
+*The clipped voxels are restored with next mask buffer update.*
 
 [Top](#top)
 ***
@@ -192,7 +192,7 @@ reslice
 
 reslice [subsample] [tag]
 
-** When thickness is 0, this option gives cross sectional area of visible region in viewport.  Users can also save the cross sectional image used for calculating the area.
+*When thickness is 0, this option gives cross sectional area of visible region in viewport.  Users can also save the cross sectional image used for calculating the area.*
 
 Save resliced volume as defined by the clip plane. The selected subvolume is resliced along the normal direction.  The extent and thickness parameter of the clip plane defines the extend of the volume saved.  The viewport needs to be active in order to save the volume using this option.  The transfer function set used for viewport governs the voxels saved.  Users can save value or opacity using this option.
 
@@ -220,7 +220,7 @@ reslice 2 1 : save with factor of 2 reduction, save only voxels that are tagged 
 ###rotate
 rotate x y z a
 
-Rotate by a degrees about the axis defined by vector x,y,z. The vector x,y,z is internally normalized.
+Rotate about the axis defined by vector x,y,z by a degrees. The vector x,y,z is internally normalized.
 ```
 Example : rotate 0.1 1.0 0.5 40
 ```
