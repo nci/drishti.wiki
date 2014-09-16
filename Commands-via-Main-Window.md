@@ -31,6 +31,7 @@ Users can enter commands in the Main Window via Command Dialog.  Press spacebar 
 * [getvolume](#getvolume)
 * [glow](#glow)
 * [grid](#grid)
+* [image2volume](#image2volume)
 * [interpolatevolumes](#interpolatevolumes)
 * [loadbarepoints](#loadbarepoints)
 * [loadgrid](#loadgrid)
@@ -416,6 +417,19 @@ Add a grid using the selected set of points in column mahor fashion. If none of 
 The order of selection of points affects the grid.
 
 Once a grid is created, points used for creating the grid are removed. The grid can be modified after it has been created - rows or columns of points can be added and removed from the grid.  Individual points on the grid can be moved.
+
+[Top](#top)
+***
+
+
+<a name="image2volume">
+### image2volume
+
+Save the volume rendered image seen on the screen as a 3D volume.  Only the opacity part will be saved as volume.
+
+Volumetric data is constructed by saving opacity information for each slice used to create the final rendered image.  The voxel size for the generated volumetric data is decided by the stepsize (which determines the number of slices used to generate the final rendered image) and scaling of the image (ie. how close is camera to the scene).
+
+Users can merge multiple volumes, used bricks to translate/rotate/scale parts of data.  Essentially whatever you see on the screen will be saved in the 3D volume.
 
 [Top](#top)
 ***
