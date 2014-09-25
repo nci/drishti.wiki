@@ -429,7 +429,7 @@ Save the volume rendered image seen on the screen as a 3D volume.  Only the opac
 
 Volumetric data is constructed by saving opacity information for each slice used to create the final rendered image.  The voxel size for the generated volumetric data is decided by the stepsize (which determines the number of slices used to generate the final rendered image) and scaling of the image (ie. how close is camera to the scene).
 
-Users can merge multiple volumes, used bricks to translate/rotate/scale parts of data.  Essentially whatever you see on the screen will be saved in the 3D volume.
+Users can merge multiple volumes, used bricks to translate/rotate/scale parts of data.  Essentially whatever you see on the screen will be saved in the 3D volume.  If you have perspective camera (which is default), you will get perspective distortion in the generated volume.  So if you don't want perspective distortion, then switch to orthographic camera before giving the image2volume command.
 
 [Top](#top)
 ***
