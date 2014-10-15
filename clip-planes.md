@@ -1,5 +1,8 @@
 Primary role of clip planes is for clipping volumes against a plane. Clipping by individual clip planes can be turned off via the bricks editor. Users can also use these for displaying captions in 3D or paste images and animated-gifs. Pasting image onto clip plane may help users when registering data from different modalities. Pasted images may also be used for conveying more information about the data. For example, users will be able to include photographs of real object into animations. Clip planes can be animated via keyframe editor.
 
+[Properties and commands](Commands-via-Clip-plane-dialog.md) for a clipping plane can be specified in the dialog which pops up when space bar is pressed while hovering over the clip plane.
+
+
 Mouse grab for crop/dissect/blend/displace/networks/paths/clipplanes is switched off when project is first loaded and when playing keyframes. Toggle mouse grab with "g" or toggle via Toggle menu.
 
 Add a clip plane by pressing "c". Clip plane is always added in the center of the volume.
