@@ -1,7 +1,17 @@
 # Mouse bindings
+|*Mouse binding*| *Description* |
+|---|----------------------------|
+| Mouse wheel<br>middle drag | Zoom camera. |
+| Mouse right drag | Translate camera. |
+| Mouse left drag | Rotate object. |
+| Mouse left double click | Align camera. |
+| Mouse right/middle double click | Center scene. Bring subvolume centroid to the center of screen. |
+| Shift + mouse right click | Change rotation pivot.<br>Normally the rotation pivot is at the center of the volume.  To change that Shift+Right mouse click on the desired point to set that point as the new rotation pivot.  Rotation pivot can be on any geometry or volume.<br>To reset the rotation pivot, Shift+Right click on empty region on screen. |
+| Mouse left+middle drag | Rotate object about the axis perpendicular to screen. |
 
-# Keyboard short cuts
 
+
+# Keyboard bindings
 |*Key*| *Description* |
 |---|----------------------------|
 | ? | Toggle information text at the bottom of the image window. |
