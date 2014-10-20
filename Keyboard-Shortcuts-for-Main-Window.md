@@ -1,5 +1,5 @@
-| *Key* | *Description* |
-|---|---|
+|*Key*| *Description* |
+|---|----------------------------|
 | ? | Toggle information text at the bottom of the image window. |
 | ESC | Quit Drishti. |
 | Spacebar | Show command input dialog. |
@@ -36,8 +36,8 @@
 | Ctrl+h | When keyboard focus is any of the panels under "View" menu, show help for that panel. |
 | | |
 | Alt+Return | Toggle full screen display. |
-| PageUp/Pagedown/Shift+Up/Shift+Down | Change still image stepsize. |
-| Home/End/Shift+Left/Shift+Right | Change drag image stepsize. |
+| PageUp<br>Pagedown<br>Shift+Up<br>Shift+Down | Change still image stepsize. |
+| Home<br>End<br>Shift+Left<br>Shift+Right | Change drag image stepsize. |
 | | |
 
 
