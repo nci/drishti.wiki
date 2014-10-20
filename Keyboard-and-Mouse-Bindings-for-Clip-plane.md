@@ -1,3 +1,5 @@
+[[Clip planes|clip-planes]]
+
 # Mouse bindings
 | *Mouse binding* | *Description* |
 |---|---|
