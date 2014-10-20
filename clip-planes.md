@@ -2,6 +2,7 @@ Primary role of clip planes is for clipping volumes against a plane. Clipping by
 
 [[Properties and commands|Commands-via-Clip-plane-dialog]] for a clipping plane can be specified in the dialog which pops up when space bar is pressed while hovering over the clip plane.
 
+[[Keyboard and Mouse Bindings for Clip plane. |Keyboard-and-Mouse-Bindings-for-Clip-plane]]
 
 Mouse grab for crop/dissect/blend/displace/networks/paths/clipplanes is switched off when project is first loaded and when playing keyframes. Toggle mouse grab with "g" or toggle via Toggle menu.
 
