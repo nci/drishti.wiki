@@ -1,3 +1,7 @@
+# Mouse bindings
+
+# Keyboard short cuts
+
 |*Key*| *Description* |
 |---|----------------------------|
 | ? | Toggle information text at the bottom of the image window. |
