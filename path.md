@@ -30,7 +30,8 @@ Viewport functionality adds a multiperspective camera.  Viewing direction for th
 |Length Text Distance | Display length of the path at a distance in screen pixels away from path.<br>-ve values will display path length on the opposite side. |
 |Same For All | Set radii and angles to be the same for all points on the path. |
 |Use For | Switch on crop/blend options. Paths can be used for cropping and blending operations. |
-|KeepInside | When using path to crop/blend, flip the direction of crop/blend operation. |
+|Keep Inside | When using path to crop/blend, flip the direction of crop/blend operation. |
+|Keep Ends | When using path to crop/blend, decide on what to do beyond the end of the path for crop/blend operation. |
 |TFset | Choose transfer function set when applying blending option. |
 |Interpolate | Interpolate this path between keyframes.  Path points, radii and angle are interpolated only if the two paths at the keyframes have identical number of points.|
 | Viewport | See below. |
