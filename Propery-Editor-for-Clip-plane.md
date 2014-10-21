@@ -77,7 +77,7 @@ When less than 2 values are supplied the viewport is disabled.<br>
 <br>
 Viewport is active only when clip planes are textured (i.e. tfset parameter is between 0 and max TFsets).  Viewport renders view from the camera placed at the clip plane position - based on thickness parameter you either get a single slice or a volume rendered slab.<br>
 <br>
-Viewport is switched off by removing all the viewport parameters<br>
+Viewport is switched off by removing all the viewport parameters, or, by pressing DEL in the viewport.<br>
 <br>
 The viewport is aligned with the red-green axes of the clip plane.  Rotating these axes rotates the image in the viewport.
 <br>
