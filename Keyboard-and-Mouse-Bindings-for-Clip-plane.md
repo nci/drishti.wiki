@@ -1,15 +1,17 @@
 [[Clip planes|clip-planes]]
 
+Mouse grab for crop/dissect/blend/displace/networks/paths/clipplanes is switched off when project is first loaded and when playing or selecting keyframes. Toggle mouse grab with **g** or toggle via **Toggle** menu.
+
 # Mouse bindings
 | *Mouse binding* | *Description* |
-|---|---|
+|---:|:---|
 | Mouse left drag | Rotate clip plane about the selected axis. |
 | Mouse right drag | Translate clip plane along the selected axis. |
 
-# Keyboards bindings
+# Keyboard bindings
 
 | *Key* | *Description* |
-|---|---|
+|---:|:---|
 | DEL | Delete currently active clip plane. |
 | f | Toggle image flipping on the clip plane.<br>Might be useful when using image on the clip plane for registration purposes. |
 | o | Toggle application of opacity parameter.<br>Works only when pasting captions or images on the clipplane. |
