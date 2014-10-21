@@ -9,8 +9,8 @@
 
 
 [[Clip Planes|clip-planes]]<br>
-- [[Property Dialog|Propery-Editor-for-Clip-plane]]<br>
-- [[Keyboard and Mouse bindings|Keyboard-and-Mouse-Bindings-for-Clip-plane]]
+[[Property Dialog|Propery-Editor-for-Clip-plane]]<br>
+[[Keyboard and Mouse bindings|Keyboard-and-Mouse-Bindings-for-Clip-plane]]
 
 
 [[Paths|path]]
