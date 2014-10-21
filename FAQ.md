@@ -107,7 +107,7 @@ http://sf.anu.edu.au/~acl900/tmp/help-videos/movevolumeswithbricks.swf
 [Top](#top)
 ***
 
-**What do I get transparent background in saved image even when I can see black background in Drishti window ?**
+**Why do I get transparent background in saved image even when I can see black background in Drishti window ?**
 
   When background colour is set to (0,0,0) then the background is transparent, but it is shown as black in Drishti rendering window.  Different imaging programs treat transparent backgrounds differently, some show it as black, some gray, some checkered.  The transparent background allows users to embed images onto different backgrounds.
 
