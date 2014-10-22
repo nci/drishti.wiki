@@ -9,10 +9,11 @@
 
 
 [[Clip Planes|clip-planes]]<br>
-[[Clip Planes Property Dialog|Propery-Editor-for-Clip-plane]]<br>
-[[Clip Planes Keyboard and Mouse bindings|Keyboard-and-Mouse-Bindings-for-Clip-plane]]
+[[Clip Planes - Property Dialog|Propery-Editor-for-Clip-plane]]<br>
+[[Clip Planes - Commands|Commands-via-Clip-plane-dialog]]<br>
+[[Clip Planes - Keyboard and Mouse bindings|Keyboard-and-Mouse-Bindings-for-Clip-plane]]
 
 
-[[Paths|path]]
-[[Path Property Dialog|Commands-via-Path]]<br>
-[[Path Keyboard and Mouse bindings|Keyboard-and-Mouse-Bindings-for-Path]]
+[[Paths|path]]<br>
+[[Paths - Property Dialog|Commands-via-Path]]<br>
+[[Paths - Keyboard and Mouse bindings|Keyboard-and-Mouse-Bindings-for-Path]]
