@@ -29,6 +29,7 @@ Users can enter commands specific to path via the path dialog.  To invoke path d
 <a name="addcamerapath">
 ### addcamerapath
 addcamerapath
+
 Add a new animation keyframe for each point on path.  Each keyframe will have camera pointing in the direction along the path.  The keyframes are added 10 frames apart, these can then be moved in order to speedup or slow the animation.
 
 An example where this option of adding keyframes could be used is when one wants to follow a tubular structure.  In this case rather than actually repositioning the camera at each point of interest, user can just create a path and make the camera follow this path by using "addcamerapath" command.
@@ -38,9 +39,8 @@ An example where this option of adding keyframes could be used is when one wants
 
 <a name="angle">
 ### angle
-angle a
-
-angle pt a
+angle a<br>
+angle pt a<br>
 
 angle a : Set rotation angle for the cross-sectional ellipse to the given value a for all the points in the path. This also affects the angle for caption and image.
 
@@ -51,13 +51,12 @@ angle pt a : Set angle a for the point pt in the path.
 
 <a name="caption">
 ### caption
-caption [no]
-
-nocaption
+caption [no]<br>
+nocaption<br>
 
 Bring up caption dialog. Caption is enabled. When caption is enabled, pressing "t" will render caption text instead of tube.
 
-**caption no**/**nocaption** will turn off caption for this path.
+*caption no*/*nocaption* will turn off caption for this path.
 
 [Top](#top)
 ***
@@ -73,28 +72,24 @@ Set height for the caption text or image texture.
 
 <a name="image">
 ### image
-image [no]
-
-noimage
+image [no]<br>
+noimage<br>
 
 Image texturing is enabled. User is asked for the image file name. When image is enabled, pressing "t" will render image texture instead of tube.
 
-"image no"/noimage will turn off image for this path.
+*image no*/*noimage* will turn off image for this path.
 
 [Top](#top)
 ***
 
 <a name="mop">
 ### mop
-mop patch [thick] [val]
-
-mop paint [tag]
-
-mop paintpatch [thick] [tag]
-
+mop patch [thick] [val]<br>
+mop paint [tag]<br>
+mop paintpatch [thick] [tag]<br>
 mop [carve|restore|set] [radius] [decay]
 
-**mop patch [thick] [val]**
+**mop patch [thick] [val]**<br>
 *patch* will patchup the region encircled by the closed path - if the path is not closed it will be treated as closed path of this operation.  The patch will be of thickness "thick" and filled with value "val".
 Default values for thick and val are 1 and 255 respectively.
 ```
@@ -106,13 +101,13 @@ mop patch 5 120 : fill 5 voxel thick patch with value 120
 These patches can be removed using "mop removepatch" via main command dialog.
 
 
-**mop paint [tag]**
+**mop paint [tag]**<br>
 Apply paint operation using nodal points of the path.
 tag value is painted within the spherical region defined by radius of the first node. 
 If no tag value is specified, 0 is assumed.
 
 
-**mop paintpatch [thick] [tag]**
+**mop paintpatch [thick] [tag]**<br>
 *paintpatch* will paint the region encircled by the closed path - if the path is not closed it will be treated as closed path of this operation.  The patch will be of thickness "thick" and tagged with value "tag".
 Default values for thick and tag are 1 and 0 respectively.
 ```
@@ -121,9 +116,8 @@ mop paintpatch : fill 1 voxel thick patch with value 0
 mop paintpatch 5 1 : fill 5 voxel thick patch with value 1
 ```
 
-**mop [carve|restore|set] [radius] [decay]**
-Apply carving/restore/set operation using nodal points of the path.
-carve/restore/set operations are applied within the spherical region defined by radius parameter. 
+**mop [carve|restore|set] [radius] [decay]**<br>
+Apply carving/restore/set operation using nodal points of the path.  These operations are applied within the spherical region defined by radius parameter. 
 
 *carve* sets the mask buffer values within the target zone to 0 smoothsteping to original values near the edge of sphere based on decay parameter.  When the value of decay is 0, there is a sharp cut.  Value of decay lies between 0 and radius.
 
@@ -140,7 +134,7 @@ moves [-]
 
 Move the path in the direction of S-axis (red).
 
-"moves -" will move the path in the opposite direction of S-axis (red).
+*moves -* will move the path in the opposite direction of S-axis (red).
 
 [Top](#top)
 ***
@@ -150,7 +144,7 @@ Move the path in the direction of S-axis (red).
 movet [-]
 
 Move the path in the direction of T-axis (green).
-"movet -" will move the path in the opposite direction of T-axis (green).
+*movet -* will move the path in the opposite direction of T-axis (green).
 
 [Top](#top)
 ***
