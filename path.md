@@ -3,12 +3,14 @@ Paths are created using *path* or *addpath* command from points. Paths can be cr
 Paths can be employed for cropping and blending transfer functions.  Volumes can be cropped along a given path.  Thick slices can also be viewed along a given path.<br>
 <br>
 Users can add, load and save path data via command dialog.<br>
-<br>
+[[Keyboard and Mouse bindings for path.|Keyboard-and-Mouse-Bindings-for-Path]]<br>
+[[Commands via path dialog|Commands-via-Path-dialog]]
+<br><br>
 Left click on the path curve will add a point and right click on a point will remove the point. Left mouse drag will move the selected point. Middle mouse drag will move the entire path.<br>
 <br>
 Users can undo/redo changes made to the paths.<br>
 <br>
-Mouse grab for crop/dissect/blend/displace/networks/paths/clipplanes is switched off when project is first loaded and when playing keyframes. Toggle mouse grab with *g* or toggle via *Toggle* menu.
+Mouse grab for crop/dissect/blend/displace/networks/paths/clipplanes is switched off when project is first loaded and when playing keyframes. Toggle mouse grab with *g* or toggle via *Toggle* menu.<br>
 <br>
 Viewport functionality adds a multiperspective camera.  Viewing direction for the multiperspective camera is along the green axis.  The up-vector for the camera is the red axis.  Snapshot are taken along the path and are joined together to form a single cohesive image.  Near and far cutting planes is controlled by the green axis length.  Users can press spacebar while in viewport window to bring up the path dialog.
 
