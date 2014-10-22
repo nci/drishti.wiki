@@ -1,3 +1,5 @@
+[[Clip plane|clip-planes]]
+
 [[images/clipplanedialog.png]]
 
 <a name="top">
@@ -14,6 +16,8 @@
 * [viewport scale](#viewportscale)
 * [camera type](#cameratype)
 * [stereo](#stereo)
+
+[[Additional commands for clip plane|Commands-via-Clip-plane-dialog]]
 
 ***
 ***
