@@ -54,7 +54,7 @@ angle pt a : Set angle a for the point pt in the path.
 caption [no]<br>
 nocaption<br>
 
-Bring up caption dialog. Caption is enabled. When caption is enabled, pressing "t" will render caption text instead of tube.
+*caption* will bring up caption dialog. Caption is enabled. When caption is enabled, pressing "t" will render caption text instead of tube.
 
 *caption no*/*nocaption* will turn off caption for this path.
 
@@ -144,6 +144,7 @@ Move the path in the direction of S-axis (red).
 movet [-]
 
 Move the path in the direction of T-axis (green).
+
 *movet -* will move the path in the opposite direction of T-axis (green).
 
 [Top](#top)
