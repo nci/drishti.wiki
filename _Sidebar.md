@@ -15,5 +15,5 @@
 
 
 [[Paths|path]]<br>
-[[Paths - Property Dialog|Commands-via-Path]]<br>
+[[Paths - Property Dialog|Commands-via-Path-dialog]]<br>
 [[Paths - Keyboard and Mouse bindings|Keyboard-and-Mouse-Bindings-for-Path]]
