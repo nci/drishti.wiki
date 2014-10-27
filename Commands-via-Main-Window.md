@@ -671,7 +671,7 @@ mop
 mop [option] [parameters]
 
 When only mop is specified, command dialog for mop will open up.
-More information on the following options available in [[MOP|mops]] command dialog.
+More information on the following options available in [[mop|mops]] command dialog.
 
 Supported options :
 * average
