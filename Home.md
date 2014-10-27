@@ -6,6 +6,16 @@ Drishti has been developed keeping in mind the end-use : visualizing tomography 
 
 Drishti works on GPUs having OpenGL 2.0 capability.
 
+
+## Releases
+**v2.5.1**<br>
+  * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1win)<br>
+  * [**Mac**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1mac)<br>
+  * [**Linux**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1linux)<br>
+
+[**All Releases**](https://github.com/AjayLimaye/drishti/releases/)
+
+
 ## Basics of Drishti
 by Bailey Lovett<br>
 http://www.scribd.com/doc/191007517/The-Basics-of-Drishti-A-Free-To-Download-Volume-Exploration-Presentation-Tool
