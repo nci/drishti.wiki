@@ -7,6 +7,7 @@
 [[Main Window Dialog|Commands-via-Main-Window]]<br>
 [[Main Window Keyboard and Mouse bindings|Keyboard and Mouse Bindings for Main Window]]
 
+[[Mops - morphological/mask operations|mops]]
 
 [[Clip Planes|clip-planes]]<br>
 [[Clip Planes - Property Dialog|Propery-Editor-for-Clip-plane]]<br>
