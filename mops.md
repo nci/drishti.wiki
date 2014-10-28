@@ -88,7 +88,9 @@ dst = (chan1 + chan2)/2
 
 <a name="blend">
 ### blend
-blend (off) : switch on/off blend mode.
+blend (off)
+
+Switch on/off blend mode.
 
 When blend mode is switched on, the paint tags that users have painted on the data are used as reference to the transfer functions for blending.  Appropriate transfer functions will be blended in place of tag colors - tag value refers to the transfer function set.  If the tag value is greater than the total number of transfer function sets, then set 0 is chosen.
 
@@ -100,7 +102,9 @@ When multiple volumes are loaded, appropriate transfer functions from different 
 
 <a name="carve">
 ### carve
-carve (off) : switch on/off carve mode.
+carve (off)
+
+Switch on/off carve mode.
 
 Using carve users can modify values in channel 1.  Only the mask values in a sperical region around mouse cursor and those that have non-zero channel 1 are affected.  Channel 1 values are normally set for non-zero opacity voxels when mask texture gets updated with transfer function change.
 
@@ -135,7 +139,7 @@ mop carverad 20 5 : influence sphere of radius 20, with 0 values within sphere o
 ### chessboard
 chessboard (sz)
 
-Chessboard distance transform.  The values start with 0 on the surface of the object and increasing inside the object. Default value for sz is 1.
+Chessboard distance transform.  The values start with 0 on the surface of the object and increasing inside the object. Default value for sz is 100.
 
 [Top](#top)
 ***
@@ -145,7 +149,7 @@ Chessboard distance transform.  The values start with 0 on the surface of the ob
 ### cityblock
 cityblock (sz)
 
-Cityblock distance transform.  The values start with 0 on the surface of the object and increasing inside the object. Default value for sz is 1.
+Cityblock distance transform.  The values start with 0 on the surface of the object and increasing inside the object. Default value for sz is 100.
 
 [Top](#top)
 ***
