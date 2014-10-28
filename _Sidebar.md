@@ -1,11 +1,10 @@
 [[Frequently Asked Questions|FAQ]]
 
-
-[[.pvl.nc file format|file-format---.pvl.nc]]
+**File Formats**<br>
+. [[.pvl.nc file format|file-format---.pvl.nc]]
 
 **Panels**<br>
 . [[Keyframe Editor|keyframe-editor]]
-
 
 
 [[Main Window Dialog|Commands-via-Main-Window]]<br>
