@@ -3,6 +3,10 @@
 
 [[.pvl.nc file format|file-format---.pvl.nc]]
 
+**Panels**<br>
+. [[Keyframe Editor|keyframe-editor]]
+
+
 
 [[Main Window Dialog|Commands-via-Main-Window]]<br>
 [[Main Window Keyboard and Mouse bindings|Keyboard and Mouse Bindings for Main Window]]
