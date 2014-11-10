@@ -1,19 +1,22 @@
 # Drishti
 
+Drishti is an open-source scientific visualisation software designed by Ajay Limaye at the National Computational Infrastructure's VizLab.
+
+The central idea of Drishti is that scientists can use it to explore and present volumetric datasets without extensive training.
+
+Drishti has been developed with its end use in mind: ie. visualising volumetric data, such as tomography data, electron-microscopy data, etc.
+
+Drishti works on GPUs with OpenGL 2.0 capability.
+
 Drishti stands for vision or insight in Sanskrit, an Indian language.
 
-Drishti has been developed keeping in mind the end-use : visualizing tomography data, electron-microscopy data, etc. Understanding the data set is important and conveying that understanding to the research community or a lay person is equally important. Drishti is aiming for both. The central idea about Drishti is that the scientists should be able to use it for exploring volumetric datasets as well as use it in presentations.
-
-Drishti works on GPUs having OpenGL 2.0 capability.
-
-
 ## Releases
-**v2.5.1**<br>
+Download the current version of Drishti (v2.5.1) for<br>
   * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1win)<br>
   * [**Mac**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1mac)<br>
   * [**Linux**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1linux)<br>
 
-[**All Releases**](https://github.com/AjayLimaye/drishti/releases/)
+[**All other releases**](https://github.com/AjayLimaye/drishti/releases/)
 
 
 ## Basics of Drishti
