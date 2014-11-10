@@ -89,7 +89,9 @@ All the best,<br>
 Preview attachment ThSch-SegPaint.JPG<br>
 Preview attachment DZG FG Morphologie Workshop _From voxels to models_ - Second circular letter.pdf<br> 
 Preview attachment Virtual Palaeontology workshop.pdf<br>
+
 ***
+
 Timothy Cox <br>
 to me, drew.whitehouse <br>
 <br>
