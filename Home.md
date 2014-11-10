@@ -18,6 +18,8 @@ Download the current version of Drishti (v2.5.1) for<br>
 
 [**All other releases**](https://github.com/AjayLimaye/drishti/releases/)
 
+## Drishti around the world
+Usage of Drishti by [researchers around the world ](https://github.com/AjayLimaye/drishti/wiki/Usage-of-Drishti-around-the-world)
 
 ## Basics of Drishti
 by Bailey Lovett<br>
