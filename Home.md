@@ -18,6 +18,9 @@ Download the current version of Drishti (v2.5.1) for<br>
 
 [**All other releases**](https://github.com/AjayLimaye/drishti/releases/)
 
+## Citation for Drishti
+Ajay Limaye; Drishti: a volume exploration and presentation tool. Proc. SPIE 8506, Developments in X-Ray Tomography VIII, 85060X (October 17, 2012)
+
 ## Drishti around the world
 Usage of Drishti by [researchers around the world ](https://github.com/AjayLimaye/drishti/wiki/Usage-of-Drishti-around-the-world)
 
