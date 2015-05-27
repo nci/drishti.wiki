@@ -13,6 +13,7 @@
 
 [**Image/Movie generation**](#imgmov)
 
+[**Mac OSX problems**](#mac)
 ***
 
 <a name="gpu">
@@ -112,6 +113,16 @@ http://sf.anu.edu.au/~acl900/tmp/help-videos/movevolumeswithbricks.swf
   When background colour is set to (0,0,0) then the background is transparent, but it is shown as black in Drishti rendering window.  Different imaging programs treat transparent backgrounds differently, some show it as black, some gray, some checkered.  The transparent background allows users to embed images onto different backgrounds.
 
   If you want black background in the saved image, set background RGB colour in "Preferences" panel to any above 0 (for e.g. 1,1,1), which is for all practical purposes black.
+
+[Top](#top)
+***
+
+
+<a name="mac">
+
+**On Mac with Retina display, the volume opens just fine, but no matter how I resize the screen, the volume is only rendered in one quarter of the screen.**
+
+The Retina display has four times the pixels of the standard MacBook Pro display.  Drishti is currently not support Retina display, but it is possible to make it work by opening the application in Low Resolution mode as described in https://support.apple.com/en-us/HT202471
 
 [Top](#top)
 ***
