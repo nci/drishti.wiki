@@ -122,8 +122,7 @@ http://sf.anu.edu.au/~acl900/tmp/help-videos/movevolumeswithbricks.swf
 
 **On Mac with Retina display, the volume opens just fine, but no matter how I resize the screen, the volume is only rendered in one quarter of the screen.**
 
-The Retina display has four times the pixels of the standard MacBook Pro display.  Drishti is currently not support Retina display, but it is possible to make it work by opening the application in Low Resolution mode as described in https://support.apple.com/en-us/HT202471
-Go to the section *I'm noticing functional or visual issues with an application. How can I make it work better?* on this page.
+The Retina display has four times the pixels of the standard MacBook Pro display.  Drishti is currently not support Retina display, but it is possible to make it work by opening the application in Low Resolution mode as described in https://support.apple.com/en-us/HT202471 . Go to the section **I'm noticing functional or visual issues with an application. How can I make it work better?** on this page.
 
 [Top](#top)
 ***
