@@ -25,8 +25,7 @@ Ajay Limaye; Drishti: a volume exploration and presentation tool. Proc. SPIE 850
 Usage of Drishti by [researchers around the world ](https://github.com/AjayLimaye/drishti/wiki/Usage-of-Drishti-around-the-world)
 
 ## Drishti wiki on Google code site
-All the contents of the wiki from google code will transferred to the github site.  But till that happens this is the table of contents from that (older) site.
-https://code.google.com/p/drishti-2/wiki/TableOfContents
+All the contents of the wiki from google code will be transferred to this github site.  But till that happens this is the table of contents from that (older) site - https://code.google.com/p/drishti-2/wiki/TableOfContents
 
 
 ## Basics of Drishti
