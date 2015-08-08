@@ -11,10 +11,10 @@ Drishti works on GPUs with OpenGL 2.0 capability.
 Drishti stands for vision or insight in Sanskrit, an Indian language.
 
 ## Releases
-Download the current version of Drishti (v2.5.1) for<br>
-  * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1win)<br>
-  * [**Mac**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1mac)<br>
-  * [**Linux**](https://github.com/AjayLimaye/drishti/releases/tag/v2.5.1linux)<br>
+Download the current version of Drishti (v2.6linux) for<br>
+  * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6win)<br>
+  * [**Mac**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6mac)<br>
+  * [**Linux**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6linux)<br>
 
 [**All other releases**](https://github.com/AjayLimaye/drishti/releases/)
 
