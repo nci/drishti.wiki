@@ -10,7 +10,13 @@ Drishti works on GPUs with OpenGL 2.0 capability.
 
 Drishti stands for vision or insight in Sanskrit, an Indian language.
 
+## Citation for Drishti
+Ajay Limaye; Drishti: a volume exploration and presentation tool. Proc. SPIE 8506, Developments in X-Ray Tomography VIII, 85060X (October 17, 2012)
+
 ## Releases
+Download the current version of Drishti (v2.6.1) for<br>
+  * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6.1win)<br>
+
 Download the current version of Drishti (v2.6) for<br>
   * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6win)<br>
   * [**Mac**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6mac)<br>
@@ -18,8 +24,6 @@ Download the current version of Drishti (v2.6) for<br>
 
 [**All other releases**](https://github.com/AjayLimaye/drishti/releases/)
 
-## Citation for Drishti
-Ajay Limaye; Drishti: a volume exploration and presentation tool. Proc. SPIE 8506, Developments in X-Ray Tomography VIII, 85060X (October 17, 2012)
 
 ## Drishti around the world
 Usage of Drishti by [researchers around the world ](https://github.com/AjayLimaye/drishti/wiki/Usage-of-Drishti-around-the-world)
