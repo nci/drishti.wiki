@@ -22,13 +22,8 @@ Download the current version of Drishti (v2.6.2) for<br>
 
 [**All other releases**](https://github.com/AjayLimaye/drishti/releases/)
 
-
-## Drishti around the world
-Usage of Drishti by [researchers around the world ](https://github.com/AjayLimaye/drishti/wiki/Usage-of-Drishti-around-the-world)
-
-## Drishti wiki on Google code site
-All the contents of the wiki from google code will be transferred to this github site.  But till that happens this is the table of contents from that (older) site - https://code.google.com/p/drishti-2/wiki/TableOfContents
-
+## Drishti Tutorials
+http://sf.anu.edu.au/~acl900/drishti_perpetualbeta/Tutorials/
 
 ## Basics of Drishti
 by Bailey Lovett<br>
@@ -40,6 +35,11 @@ https://www.youtube.com/user/900acl/videos?sort=dd&flow=list&page=1&view=1
 ## Some more help videos
 http://sf.anu.edu.au/~acl900/tmp/help-videos/
 http://sf.anu.edu.au/Vizlab/drishti/help.shtml
+## Drishti around the world
+Usage of Drishti by [researchers around the world ](https://github.com/AjayLimaye/drishti/wiki/Usage-of-Drishti-around-the-world)
+
+## Drishti wiki on Google code site
+All the contents of the wiki from google code will be transferred to this github site.  But till that happens this is the table of contents from that (older) site - https://code.google.com/p/drishti-2/wiki/TableOfContents
 
 ## Subscribe to Drishti User Group
 [Visit this group](http://groups.google.com/group/drishti-user-group?hl=en)<br>
