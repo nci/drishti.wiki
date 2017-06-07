@@ -5,6 +5,7 @@
 ***
 
 <a name="top">
+
 [**Program Fails**](#gpu)
 
 [**Operations on Volume Data**](#volop)
@@ -129,7 +130,7 @@ The Retina display has four times the pixels of the standard MacBook Pro display
 
 **On Sierra, apps may get quarantined - (http://lapcatsoftware.com/articles/app-translocation.html): Starting with macOS Sierra, running a newly-downloaded app from a disk image, archive, or the Downloads directory will cause Gatekeeper to isolate that app at a unspecified read-only location in the filesystem. This will prevent the app from accessing code or content using relative paths.**
 
-Fix from Charlotte Brassey <br>
+Fix from Charlotte Brassey - <br>
 Remove the quarantine attribute from the .app files in terminal <br>
 sudo xattr -r -d com.apple.quarantine […].app
 
