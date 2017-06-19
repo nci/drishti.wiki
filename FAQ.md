@@ -125,12 +125,23 @@ http://sf.anu.edu.au/~acl900/tmp/help-videos/movevolumeswithbricks.swf
 
 The Retina display has four times the pixels of the standard MacBook Pro display.  Drishti is currently not support Retina display, but it is possible to make it work by opening the application in Low Resolution mode as described in https://support.apple.com/en-us/HT202471. Go to the section **I'm noticing functional or visual issues with an application. How can I make it work better?** on this page.
 
+**Fix from Hollister Herhold** - <br>
+I ran into this issue and was able to fix it. You need to edit drishti.app/Contents/Info.plist and add a new key. Right after NSPrincipalClass you need to add an NSHighResolutionCapable key set to False. See bold lines below, these are the ones added.
+
+        <key>NSPrincipalClass</key>
+        <string>NSApplication</string>
+        <key>NSHighResolutionCapable</key>
+        <string>False</string>
+        <key>CFBundleIconFile</key>
+        <string></string>
+
+
 [Top](#top)
 ***
 
 **On Sierra, apps may get quarantined - (http://lapcatsoftware.com/articles/app-translocation.html): Starting with macOS Sierra, running a newly-downloaded app from a disk image, archive, or the Downloads directory will cause Gatekeeper to isolate that app at a unspecified read-only location in the filesystem. This will prevent the app from accessing code or content using relative paths.**
 
-Fix from Charlotte Brassey - <br>
+**Fix from Charlotte Brassey** - <br>
 Remove the quarantine attribute from the .app files in terminal <br>
 sudo xattr -r -d com.apple.quarantine […].app
 
