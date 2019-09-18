@@ -14,21 +14,23 @@ Drishti stands for vision or insight in Sanskrit, an Indian language.
 Ajay Limaye; Drishti: a volume exploration and presentation tool. Proc. SPIE 8506, Developments in X-Ray Tomography VIII, 85060X (October 17, 2012)
 
 ## Releases
-Download the current version of Drishti (v2.6.3) for<br>
-  * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6.3win)<br>
-  * [**Mac**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6.3mac)<br>
-  * [**Linux**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6.3linux)<br>
-
+Download the current version of Drishti (v2.6.5) for<br>
+  * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.6.5win)<br>
+  
+  * [**Chinese v2.6.5 Update**](https://github.com/nci/drishti/wiki/Drishti-2.6.5---Chinese-Update)
 
 [**All other releases**](https://github.com/AjayLimaye/drishti/releases/)
 
 ## Drishti Prayog
 http://nci.org.au/systems-services/scientific-visualisation/visualisation-services/drishti-prayog/
-<br>Updated version and help available at http://sf.anu.edu.au/~acl900/DrishtiPrayog/
+<br>Updated version and help available on [AARNET CloudStor](https://cloudstor.aarnet.edu.au/plus/s/bxu1ZH4ywZEzl38)
 <br>Drishti Prayog [guide](https://www.ccpi.ac.uk/sites/www.ccpi.ac.uk/files/uploaded_documents/Drishti%20Prayog%20User%20Guide.pdf) on [CCPi](https://www.ccpi.ac.uk/) website 
 
+## Drishti VR
+[AARNET CloudStor](https://cloudstor.aarnet.edu.au/plus/s/ykqMmmikfXxHxKC?path=%2FDrishtiVR)
+                   
 ## Drishti Tutorials
-http://sf.anu.edu.au/~acl900/drishti_perpetualbeta/Tutorials/
+[AARNET CloudStor](https://cloudstor.aarnet.edu.au/plus/s/ykqMmmikfXxHxKC?path=%2FTutorials)
 
 ## Basics of Drishti
 by Bailey Lovett<br>
@@ -37,7 +39,9 @@ http://www.scribd.com/doc/191007517/The-Basics-of-Drishti-A-Free-To-Download-Vol
 ## You tube channel
 https://www.youtube.com/user/900acl/videos?sort=dd&flow=list&page=1&view=1
 
-## Help videos from Robert Asher
+## User generated help videos
+https://www.youtube.com/watch?v=pd9azHTGaB4
+<br>
 https://www.youtube.com/playlist?list=PLvCBlNTgzwb9OrBO20JGFl4aEaBA8TZZI
 
 ## Some more help videos
