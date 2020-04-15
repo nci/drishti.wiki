@@ -4,22 +4,21 @@ v2.6.6版本使用最新版的Qt 5.14.1和 libQGLViewer 2.6.4架构，优化了D
 具体更新如下：<br>
 
 Drishti Import:<br>
-•	支持导入单个和多个DICOM 格式的文件。<br>
+  • 支持导入单个和多个DICOM 格式的文件。<br>
 <br>
 Drishti Render:<br>
-•	“Mesh simplification (即网格简化)”在“Plugins”菜单下可以找到，用于以减小网格尺寸，调整精度等操作，方便后续进行三维建模或是3D打印。<br>
-•	新加入“Brightness control(即亮度控制)”，可减少/增加光，提供更具表现力的图像。<br>
-•	“GI Lighting(即GI照明)”现可在“Ray casting(即射线投射)”模式下操作。<br>
-•	在Gradient Editor中新增了任意颜色功能。 <br>
+  • “Mesh simplification (即网格简化)”在“Plugins”菜单下可以找到，用于以减小网格尺寸，调整精度等操作，方便后续进行三维建模或是3D打印。<br>
+  • 新加入“Brightness control(即亮度控制)”，可减少/增加光，提供更具表现力的图像。<br>
+  • “GI Lighting(即GI照明)”现可在“Ray casting(即射线投射)”模式下操作。<br>
+  • 在Gradient Editor中新增了任意颜色功能。 <br>
 <br>
 Drishti Paint：<br>
-•	新增不同程度的“Gradient thresholding (即梯度阈值) ”。梯度阈值的应有助于低对比度标本的三维重建。<br>
-•	新加提取指定厚度的“tubes/sheets（即管/板的提取）”功能,在“3d Viewer”中按下空格键时在对话框里输入 “tubes (即管)”命令即可运用该功能。<br>
-•	可以自定义“tag”的名字。为重建工作提供便利。<br>
+  • 新增不同程度的“Gradient thresholding (即梯度阈值) ”。梯度阈值的应有助于低对比度标本的三维重建。<br>
+  • 新加提取指定厚度的“tubes/sheets（即管/板的提取）”功能,在“3d Viewer”中按下空格键时在对话框里输入 “tubes (即管)”命令即可运用该功能。<br>
+  • 可以自定义“tag”的名字。为重建工作提供便利。<br>
 <br>
 
 点击以下链接，下载 Drishti v2.6.6：<br>
-<br>
 https://github.com/nci/drishti/releases/tag/v2.6.6win<br>
 <br>
 <br>
