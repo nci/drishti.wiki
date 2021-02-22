@@ -16,8 +16,8 @@ Ajay Limaye; Drishti: a volume exploration and presentation tool. Proc. SPIE 850
 ## Releases
 Download the current version of Drishti (v2.7) for<br>
   * [**Windows**](https://github.com/AjayLimaye/drishti/releases/tag/v2.7win)<br>
-  
-  * [**Chinese v2.6.6 Update**](https://github.com/nci/drishti/wiki/Drishti-2.6.6---Chinese-Update)
+  * [**Linux**](https://github.com/AjayLimaye/drishti/releases/tag/v-2.7linux)<br>
+  * [**Chinese v2.6.6 Update**](https://github.com/AjayLimaye/drishti/wiki/Drishti-2.6.6---Chinese-Update)
 
 [**All other releases**](https://github.com/AjayLimaye/drishti/releases/)
 
